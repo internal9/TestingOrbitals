@@ -1,3 +1,5 @@
+const ReplStorage = game:GetService("ReplicatedStorage")
+const orbitlib = require(ReplStorage.orbitlib)
 const bodies = {}
 
 local function init()
