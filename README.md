@@ -10,3 +10,4 @@ testing models
 # ???:
  - f3x building on a moving body
  - system scale
+ - space physics for parts, especially when welded
